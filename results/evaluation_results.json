@@ -1,0 +1,32 @@
+{
+  "model": "roberta-base",
+  "training_samples": 20000,
+  "mage_in_domain": {
+    "accuracy": 0.6088438173945969,
+    "macro_f1": 0.570148242208301,
+    "auc_roc": 0.6966029847444106,
+    "fpr": 0.6922698339786075
+  },
+  "mage_in_domain_nes": {
+    "accuracy": 0.6088438173945969,
+    "macro_f1": 0.570148242208301,
+    "auc_roc": 0.6966029847444106,
+    "fpr": 0.6922698339786075
+  },
+  "mage_in_domain_nnes": {
+    "accuracy": 0.6088438173945969,
+    "macro_f1": 0.570148242208301,
+    "auc_roc": 0.6966029847444106,
+    "fpr": 0.6922698339786075
+  },
+  "mixset_ood_nes": {
+    "accuracy": 0.49166666666666664,
+    "macro_f1": 0.4916652546257073,
+    "auc_roc": 0.47916666666666663,
+    "fpr": 0.51
+  },
+  "ielts_ood_nnes_fpr_only": {
+    "fpr": 0.6232179226069247,
+    "note": "Single-class (all human). AUC-ROC/F1 undefined. FPR=false positive rate on NNES essays."
+  }
+}

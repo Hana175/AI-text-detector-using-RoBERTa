@@ -1,0 +1,36 @@
+Coding Task. implement an existing AI text detector
+Description:
+AI text detection is the core tool of this thesis. Before evaluating the bias of detector over non-native writing, we need to understand how the detector itself works and performs. This task requires you to select and implement an AI text detector and evaluate it on a given dataset, and explain your design decisions.
+
+Methods:
+Dataset:
+Trainset: MAGE[2] (available on Huggingface)
+Testset: 
+In domain: MAGE[2] test split (with NNES/NES label)
+Out of domain: 
+NES: MixSet[3] test split (around 600 rows)  Available in 🤗HF
+NNES: IELTS test split (around 490 rows) Available in 🤗HF
+Detector: (just for your reference, you could pick one of it below)
+Traditional ML, e.g., SVM 
+Pre-train model, e.g., RoBERTa
+LLM-as-judge: e.g., LLaMA-3
+Evaluation:
+Accuracy、Macro-F1、AUC-ROC, FPR
+Code requirement:
+The version of Python should be larger than 3.10
+Contain necessary comments, make sure your code is readable to others. 
+If submitting a repository, include a simple README file. If submitting a notebook, ensure it is well-structured.
+
+Deliverable:
+Your code (Github link to your Repo/jupyter notebook), 
+Evaluation report, including a brief introduction, experimental setup, and result report, error analysis and limitation (1-2 pages are enough)
+
+Deadline:
+4th March. 23:50. Please send us your result as early as possible so that we have enough time to look through it. 
+
+
+
+Reference:
+GenAI Content Detection Task 1: English and Multilingual Machine-Generated Text Detection: AI vs. Human (Wang et al., GenAIDetect 2025)
+MAGE: Machine-generated Text Detection in the Wild (Li et al., ACL 2024)
+LLM-as-a-Coauthor: Can Mixed Human-Written and Machine-Generated Text Be Detected? (Zhang et al., Findings 2024)
